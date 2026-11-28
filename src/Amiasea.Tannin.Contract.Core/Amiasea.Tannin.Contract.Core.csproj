@@ -1,9 +1,20 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+﻿
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+
+    <PackageId>Amiasea.Tannin.Contract.Core</PackageId>
+    <Authors>Amiasea</Authors>
+    <Description>Core contract types and commands for Amiasea Tannin.</Description>
+    <RepositoryUrl>https://github.com/amiasea-enterprise-orchard/contract-core</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
   </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="HotChocolate.Types" Version="16.7.6" />
+  </ItemGroup>
 
 </Project>
